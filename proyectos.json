@@ -1,0 +1,12 @@
+[
+  {
+    "titulo": "Riego Automático de Plantas con Emociones",
+    "descripcion": "Un sistema de riego que expresa emociones según la humedad del suelo.",
+    "url": "https://youtube.com/tu_video_riego"
+  },
+  {
+    "titulo": "Sensor de Temperatura con Arduino",
+    "descripcion": "Mide la temperatura ambiente y muestra en pantalla LCD.",
+    "url": "https://youtube.com/tu_video_temperatura"
+  }
+]
